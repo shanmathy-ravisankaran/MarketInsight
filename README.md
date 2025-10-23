@@ -20,3 +20,34 @@ Market Insight leverages advanced AI agents to deliver real-time stock market in
 - Real-time streaming responses
 - Responsive design for all devices
 
+## Getting Started
+
+### Prerequisites
+- Python 3.x
+- Node.js (for frontend)
+- OpenAI API key
+
+### Installation
+
+1. Clone the repository
+2. Install Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Set up environment variables in `.env` file
+4. Install frontend dependencies:
+   ```bash
+   cd frontend
+   npm install
+   ```
+5. Run the backend server:
+   ```bash
+   python main.py
+   ```
+6. Run the frontend development server:
+   ```bash
+   cd frontend
+   npm run dev
+   ```
+7. Access the API at `http://localhost:8000` and frontend at `http://localhost:5173`
+
